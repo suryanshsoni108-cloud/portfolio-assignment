@@ -1,0 +1,12 @@
+# Digital, Data & AI Literacy - GitHub Assignment
+name = "Suryansh Soni"
+roll_no = "26bban0465"
+course = "BBA (New Age Digital Marketing)"
+
+def show_details():
+    print("Student Name:", name)
+    print("Roll Number:", roll_no)
+    print("Course:", course)
+    print("Status: Successfully uploaded to GitHub!")
+
+show_details()
